@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.2.0] - Unreleased
 
+### Security
+- serde / serde_core / serde_derive from 1.0.229 to 1.0.230 (1.0.229 was yanked; 2 Cargo.lock file(s), no other dependency moved)
+
 ### Changed
 
 - Licence: from `MIT OR Apache-2.0` to `LicenseRef-Proprietary` from this version (the source stays published for reading; using it needs a written agreement); published versions keep their licence
